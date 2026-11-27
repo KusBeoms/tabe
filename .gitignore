@@ -1,0 +1,10 @@
+# Claude Code
+.omc/
+.claude/
+
+# Visual Studio Code
+.vscode/
+
+# Python
+__pycache__/
+.venv/
